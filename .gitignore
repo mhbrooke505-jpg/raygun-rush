@@ -1,0 +1,38 @@
+# Unity makes these again by itself
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Built copies of the game (attach them to a GitHub release instead)
+/[Bb]uild/
+/[Bb]uilds/
+*_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Code editor files, also made again by Unity
+/.vs/
+/.vscode/
+/.idea/
+/.vsconfig
+/*.csproj
+/*.sln
+/*.slnx
+*.user
+*.suo
+*.pidb
+*.booproj
+/UpgradeLog*.htm
+
+# Crash reports and system files
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+
+# The original models as they were supplied (the game uses the ones in Assets)
+/RAYGUN RUSH Models/

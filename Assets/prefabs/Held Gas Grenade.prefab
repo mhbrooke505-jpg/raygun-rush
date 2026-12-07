@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &503315421703471616
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 609695844999264523}
+  - component: {fileID: 7005378849706346583}
+  m_Layer: 0
+  m_Name: Held Gas Grenade
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &609695844999264523
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 503315421703471616}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5877896993580671763}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7005378849706346583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 503315421703471616}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ea8897710b54b47a38702eb25ea6e8c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  model: {fileID: 5877896993580671763}
+  rest: {x: 0.25, y: -0.22, z: 0.62}
+  cookOffset: {x: -0.05, y: 0.05, z: -0.06}
+  restAngles: {x: -12, y: 200, z: 14}
+  gas: {fileID: 5133684761919712213}
+--- !u!1001 &3061331828777505780
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 609695844999264523}
+    m_Modifications:
+    - target: {fileID: 1714414141950316412, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2401418602354271800, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_Name
+      value: Gas Grenade
+      objectReference: {fileID: 0}
+    - target: {fileID: 5318799198404931626, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.22
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.62
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.18395497
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.13737628
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9699004
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.081126675
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+--- !u!4 &5133684761919712213 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7873006845410818081, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+  m_PrefabInstance: {fileID: 3061331828777505780}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5877896993580671763 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8930203996536647911, guid: 73e9d7c8f4f1c2b45aefd7cbfcfb83df, type: 3}
+  m_PrefabInstance: {fileID: 3061331828777505780}
+  m_PrefabAsset: {fileID: 0}

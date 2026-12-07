@@ -1,0 +1,26 @@
+Raygun Rush - recorded sound shortlist (all CC0 / public domain). Nothing downloaded yet.
+
+PACKS
+Prepared SFX Library.7z      193,954,738  https://opengameart.org/sites/default/files/Prepared%20SFX%20Library.7z  (The Free Firearm Sound Library)
+kenney_impact-sounds.zip         800,850  kenney.nl/assets/impact-sounds  (signed link from /download-link/6173736574732f696d706163742d736f756e6473)
+kenney_rpg-audio.zip             964,837  kenney.nl/assets/rpg-audio     (signed link from /download-link/6173736574732f7270672d617564696f)
+
+FREESOUND HQ PREVIEWS (ogg)                       bytes  use
+182429_71257-hq.ogg     qubodup Explosion          55,851  Explosion
+182432_71257-hq.ogg     qubodup Explosive 1 v1     83,270  Explosion
+189778_71257-hq.ogg     qubodup Explosive          142,717  Explosion / GasBlast body
+609588_1038806-hq.ogg   unfa Firecracker Explosion 56,485  CigPop
+477846_10201334-hq.ogg  Astounded short-gas-leak   34,987  GasBlast release
+615668_1819746-hq.ogg   henrikcederblad gas leak 01 161,847 GasHiss loop
+182794_71257-hq.ogg     qubodup Rocket Launch      491,699  RocketLaunch
+730041_2394357-hq.ogg   reg7783 hobby rocket       200,574  RocketMotor loop
+396470_5415774-hq.ogg   kev_durr Electric Sparks   522,492  RayShot
+189630_2816253-hq.ogg   elliott.klein Spark          6,538  RayImpact
+52202_626508-hq.ogg     sentryx86 shotgun loading  170,652  ShotgunReload
+171211_1769769-hq.ogg   brianhanson2nd Dry Fire     39,131  DryFire
+196563_1510982-hq.ogg   kylepyke Knife throw 2      15,313  KunaiThunk
+196562_1510982-hq.ogg   kylepyke Knife throw 1      15,876  KunaiThunk
+181906_850742-hq.ogg    CapsLok Short Swooshes2    225,995  Swing / PitchforkSwing / KunaiThrow
+47988_333536-hq.ogg     vibe_crc zippo 5 shots     109,204  CigFlick
+URL pattern: https://cdn.freesound.org/previews/<id/1000>/<file>
+Total previews: 2,332,631 bytes

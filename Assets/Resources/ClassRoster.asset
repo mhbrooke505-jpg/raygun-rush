@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8857dcd409b195468b03209bba1dc34, type: 3}
+  m_Name: ClassRoster
+  m_EditorClassIdentifier: 
+  classes:
+  - displayName: Ranger
+    prefab: {fileID: 7082800909267218636, guid: eb9e9a565f76c234c8ac7a3657499ca6, type: 3}
+    stats: {fileID: 11400000, guid: 27902691e4c420846a9a0c5ba5281db5, type: 2}
+    role: Rocket-jumping artillery
+    blurb: A frontier gunslinger with a rocket on the shoulder. Shell the arena from
+      afar, then ride your own blast up to the high ground.
+    kit: "PRIMARY|Rocket Launcher|90-damage blast \xB7 4 per clip\nSECONDARY|Ray
+      Burster|3-ray hitscan burst \xB7 22 per ray\nMELEE|Melee|Heavy swing \xB7 hits
+      harder at speed\n*|Rocket jump: fire at your feet to fly\n*|Your own blasts
+      hurt you half as much"
+    accent: {r: 1, g: 0.47, b: 0.25, a: 1}
+  - displayName: Farmer
+    prefab: {fileID: 8262727033954436474, guid: 3fbb975c9b2bf754ea3c19d066610a9b, type: 3}
+    stats: {fileID: 11400000, guid: 3c185581bd7b8a94d9cbf3c7a7bf351c, type: 2}
+    role: Charging heavy hitter
+    blurb: No guns, no problem. Kick the boots into gear, lower the pitchfork and
+      arrive faster than anyone can aim.
+    kit: "MELEE|Pitchfork|Long reach \xB7 deadly at full charge\nABILITY|Boots|3
+      s charge at lethal speed \xB7 15 s recharge\n*|Shield: +30 max health, counted
+      above\n*|Head-on wall crashes hurt: glance off them"
+    accent: {r: 0.58, g: 0.88, b: 0.32, a: 1}
+  - displayName: Flapper
+    prefab: {fileID: 8262727033954436474, guid: a1d07251cba385f45b4ebf5974059f51, type: 3}
+    stats: {fileID: 11400000, guid: 719dbb73bff7da24096189b35fd72285, type: 2}
+    role: Gas, smoke and speed
+    blurb: Jazz-age trouble with a cigarette holder. Fill the corridors with poison
+      gas, then light up and leave everyone behind.
+    kit: "PRIMARY|Gas Grenade|Hold to cook \xB7 100 blast, then a gas column\nSECONDARY|Cigarette|Throw:
+      45 damage + a speed cloud for your team\nMELEE|Fan|Big knockback \xB7 hits
+      harder at speed\n*|Alt-fire smokes it: +15% speed for 10 s\n*|Over-cooked grenades
+      go off in your hand"
+    accent: {r: 0.98, g: 0.52, b: 0.86, a: 1}
+  - displayName: Master
+    prefab: {fileID: 8262727033954436474, guid: 8ff1fc6b867e26c48adfa71ae16d2328, type: 3}
+    stats: {fileID: 11400000, guid: f8de511affda74d4883eb01880133a70, type: 2}
+    role: Hit-and-run duelist
+    blurb: Light on the feet and hard to pin down. Hop to build speed, blast in point-blank
+      and steal back the health you lose.
+    kit: "PRIMARY|Double Barrel|11 pellets \xD7 10 \xB7 the kick launches you\nSECONDARY|Kunai|30
+      damage + a lifesteal zone \xB7 2 charges\nMELEE|Palm Strike|Quick strike \xB7
+      hits harder at speed\n*|+8% speed every bunny hop, up to 3\xD7\n*|Takes 30%
+      less damage from impacts"
+    accent: {r: 0.42, g: 0.78, b: 1, a: 1}
